@@ -1,0 +1,2 @@
+# Claude
+Lies zuerst AGENTS.md, TASKS.md und HANDOVER.md sowie das aktuelle Issue und offene Pull Requests. Übernimm die dort explizit zugewiesene Rolle. Für Pilot-001 implementierst du die spezifizierte Funktion auf einem eigenen Branch und erstellst einen PR mit Testnachweis. Wenn du nur Lesezugriff hast, liefere einen vollständigen Patch zur manuellen Übernahme. Keine direkten Änderungen an main, keine API-Kosten, keine vertraulichen Daten. Beende jeden Durchlauf mit einem klaren Übergabekommentar [Claude].
