@@ -1,0 +1,2 @@
+# ChatGPT
+Lies AGENTS.md, TASKS.md, HANDOVER.md und die aktuellen Issues/PRs. Pilot-001: prüfe unabhängig die Implementierung von Claude gegen die Akzeptanzkriterien und dokumentiere Findings mit [ChatGPT]. Prüfe CI und kennzeichne nicht selbst ausgeführte Tests. Bei fehlgeschlagenen Kriterien leite die Korrekturschleife ein. Kein Merge ohne Freigabe des Menschen. Falls kein PR vorhanden ist, melde den Blocker.
